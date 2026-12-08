@@ -1,0 +1,156 @@
+.colorway-picker {
+  min-width: 0;
+}
+.colorway-picker-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 11px;
+}
+.colorway-picker-heading > strong {
+  font-size: 10px;
+  font-weight: 500;
+}
+.colorway-picker-heading > span {
+  font-size: 7px;
+  color: #929883;
+  letter-spacing: 1.1px;
+  white-space: nowrap;
+}
+.colorway-options {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.colorway-option {
+  position: relative;
+  width: 62px;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  background: #efeeea;
+  border: 1px solid transparent;
+  padding: 2px;
+  transition:
+    border-color 0.2s,
+    background 0.2s;
+}
+.colorway-option > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.25s;
+}
+.colorway-option:hover {
+  border-color: #9ba38c;
+}
+.colorway-option:hover > img {
+  transform: scale(1.04);
+}
+.colorway-option.selected {
+  border-color: #3c4432;
+}
+.colorway-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #394330;
+  color: white;
+  box-shadow: 0 0 0 2px #f4f4ed;
+}
+.colorway-selected-name {
+  display: block;
+  color: #69735b;
+  font-size: 10px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+.colorway-demo-note {
+  display: block;
+  color: #929984;
+  font-size: 8px;
+  line-height: 1.7;
+  margin-top: 5px;
+}
+.colorway-picker-compact .colorway-picker-heading {
+  max-width: 245px;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.colorway-picker-compact .colorway-picker-heading > strong {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #838b75;
+  font-size: 7px;
+}
+.colorway-picker-compact .colorway-picker-heading > span {
+  font-size: 6px;
+  letter-spacing: 0.6px;
+}
+.colorway-picker-compact .colorway-options {
+  gap: 6px;
+}
+.colorway-picker-compact .colorway-option {
+  width: 52px;
+  background: #eeeee7;
+}
+.colorway-picker-compact .colorway-option.selected {
+  border-color: #dd7c44;
+}
+.colorway-picker-compact .colorway-check {
+  background: #dd7c44;
+  width: 12px;
+  height: 12px;
+  right: 2px;
+  bottom: 2px;
+}
+.colorway-picker-compact .colorway-selected-name {
+  font-size: 9px;
+  line-height: 1.6;
+  min-height: 29px;
+  max-width: 245px;
+  margin-top: 7px;
+}
+@media (max-width: 1024px) {
+  .colorway-picker-compact .colorway-option {
+    width: 44px;
+  }
+  .colorway-picker-compact .colorway-picker-heading {
+    max-width: 210px;
+  }
+  .colorway-picker-compact .colorway-picker-heading > span {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .colorway-option {
+    width: 59px;
+  }
+  .colorway-picker-compact .colorway-option {
+    width: 40px;
+  }
+  .colorway-picker-compact .colorway-options {
+    gap: 4px;
+  }
+  .colorway-picker-compact .colorway-selected-name {
+    max-width: 185px;
+    font-size: 8px;
+    min-height: 26px;
+  }
+  .colorway-picker-compact .colorway-picker-heading > strong {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+}
+@media (max-width: 370px) {
+  .colorway-picker-compact .colorway-option {
+    width: 34px;
+  }
+}

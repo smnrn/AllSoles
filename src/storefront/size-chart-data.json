@@ -1,0 +1,963 @@
+{
+  "sources": {
+    "Men": "https://www.nike.com/ph/size-fit/mens-footwear",
+    "Women": "https://www.nike.com/ph/size-fit/womens-footwear",
+    "Kids": "https://www.nike.com/ph/size-fit/kids-footwear"
+  },
+  "note": "Nike published conversions. Foot lengths in cm are converted from published inch values and rounded; CM/JP label sizes are a different field. Other brands may differ.",
+  "Men": [
+    {
+      "us": "3.5",
+      "pairedUs": "5",
+      "uk": "3",
+      "eu": "35.5",
+      "cmLabel": "22.5",
+      "footCm": 21.6,
+      "footInches": "8 1/2"
+    },
+    {
+      "us": "4",
+      "pairedUs": "5.5",
+      "uk": "3.5",
+      "eu": "36",
+      "cmLabel": "23",
+      "footCm": 22.1,
+      "footInches": "8 11/16"
+    },
+    {
+      "us": "4.5",
+      "pairedUs": "6",
+      "uk": "4",
+      "eu": "36.5",
+      "cmLabel": "23.5",
+      "footCm": 22.4,
+      "footInches": "8 13/16"
+    },
+    {
+      "us": "5",
+      "pairedUs": "6.5",
+      "uk": "4.5",
+      "eu": "37.5",
+      "cmLabel": "23.5",
+      "footCm": 22.9,
+      "footInches": "9"
+    },
+    {
+      "us": "5.5",
+      "pairedUs": "7",
+      "uk": "5",
+      "eu": "38",
+      "cmLabel": "24",
+      "footCm": 23.3,
+      "footInches": "9 3/16"
+    },
+    {
+      "us": "6",
+      "pairedUs": "7.5",
+      "uk": "5.5",
+      "eu": "38.5",
+      "cmLabel": "24",
+      "footCm": 23.7,
+      "footInches": "9 5/16"
+    },
+    {
+      "us": "6.5",
+      "pairedUs": "8",
+      "uk": "6",
+      "eu": "39",
+      "cmLabel": "24.5",
+      "footCm": 24.1,
+      "footInches": "9 1/2"
+    },
+    {
+      "us": "7",
+      "pairedUs": "8.5",
+      "uk": "6",
+      "eu": "40",
+      "cmLabel": "25",
+      "footCm": 24.6,
+      "footInches": "9 11/16"
+    },
+    {
+      "us": "7.5",
+      "pairedUs": "9",
+      "uk": "6.5",
+      "eu": "40.5",
+      "cmLabel": "25.5",
+      "footCm": 24.9,
+      "footInches": "9 13/16"
+    },
+    {
+      "us": "8",
+      "pairedUs": "9.5",
+      "uk": "7",
+      "eu": "41",
+      "cmLabel": "26",
+      "footCm": 25.4,
+      "footInches": "10"
+    },
+    {
+      "us": "8.5",
+      "pairedUs": "10",
+      "uk": "7.5",
+      "eu": "42",
+      "cmLabel": "26.5",
+      "footCm": 25.9,
+      "footInches": "10 3/16"
+    },
+    {
+      "us": "9",
+      "pairedUs": "10.5",
+      "uk": "8",
+      "eu": "42.5",
+      "cmLabel": "27",
+      "footCm": 26.2,
+      "footInches": "10 5/16"
+    },
+    {
+      "us": "9.5",
+      "pairedUs": "11",
+      "uk": "8.5",
+      "eu": "43",
+      "cmLabel": "27.5",
+      "footCm": 26.7,
+      "footInches": "10 1/2"
+    },
+    {
+      "us": "10",
+      "pairedUs": "11.5",
+      "uk": "9",
+      "eu": "44",
+      "cmLabel": "28",
+      "footCm": 27.1,
+      "footInches": "10 11/16"
+    },
+    {
+      "us": "10.5",
+      "pairedUs": "12",
+      "uk": "9.5",
+      "eu": "44.5",
+      "cmLabel": "28.5",
+      "footCm": 27.5,
+      "footInches": "10 13/16"
+    },
+    {
+      "us": "11",
+      "pairedUs": "12.5",
+      "uk": "10",
+      "eu": "45",
+      "cmLabel": "29",
+      "footCm": 27.9,
+      "footInches": "11"
+    },
+    {
+      "us": "11.5",
+      "pairedUs": "13",
+      "uk": "10.5",
+      "eu": "45.5",
+      "cmLabel": "29.5",
+      "footCm": 28.4,
+      "footInches": "11 3/16"
+    },
+    {
+      "us": "12",
+      "pairedUs": "13.5",
+      "uk": "11",
+      "eu": "46",
+      "cmLabel": "30",
+      "footCm": 28.7,
+      "footInches": "11 5/16"
+    },
+    {
+      "us": "12.5",
+      "pairedUs": "14",
+      "uk": "11.5",
+      "eu": "47",
+      "cmLabel": "30.5",
+      "footCm": 29.2,
+      "footInches": "11 1/2"
+    },
+    {
+      "us": "13",
+      "pairedUs": "14.5",
+      "uk": "12",
+      "eu": "47.5",
+      "cmLabel": "31",
+      "footCm": 29.7,
+      "footInches": "11 11/16"
+    },
+    {
+      "us": "13.5",
+      "pairedUs": "15",
+      "uk": "12.5",
+      "eu": "48",
+      "cmLabel": "31.5",
+      "footCm": 30.0,
+      "footInches": "11 13/16"
+    },
+    {
+      "us": "14",
+      "pairedUs": "15.5",
+      "uk": "13",
+      "eu": "48.5",
+      "cmLabel": "32",
+      "footCm": 30.5,
+      "footInches": "12"
+    },
+    {
+      "us": "14.5",
+      "pairedUs": "16",
+      "uk": "13.5",
+      "eu": "49",
+      "cmLabel": "32.5",
+      "footCm": 31.0,
+      "footInches": "12 3/16"
+    },
+    {
+      "us": "15",
+      "pairedUs": "16.5",
+      "uk": "14",
+      "eu": "49.5",
+      "cmLabel": "33",
+      "footCm": 31.3,
+      "footInches": "12 5/16"
+    },
+    {
+      "us": "15.5",
+      "pairedUs": "17",
+      "uk": "14.5",
+      "eu": "50",
+      "cmLabel": "33.5",
+      "footCm": 31.8,
+      "footInches": "12 1/2"
+    },
+    {
+      "us": "16",
+      "pairedUs": "17.5",
+      "uk": "15",
+      "eu": "50.5",
+      "cmLabel": "34",
+      "footCm": 32.2,
+      "footInches": "12 11/16"
+    },
+    {
+      "us": "16.5",
+      "pairedUs": "18",
+      "uk": "15.5",
+      "eu": "51",
+      "cmLabel": "34.5",
+      "footCm": 32.5,
+      "footInches": "12 13/16"
+    },
+    {
+      "us": "17",
+      "pairedUs": "18.5",
+      "uk": "16",
+      "eu": "51.5",
+      "cmLabel": "35",
+      "footCm": 33.0,
+      "footInches": "13"
+    },
+    {
+      "us": "17.5",
+      "pairedUs": "19",
+      "uk": "16.5",
+      "eu": "52",
+      "cmLabel": "35.5",
+      "footCm": 33.5,
+      "footInches": "13 3/16"
+    },
+    {
+      "us": "18",
+      "pairedUs": "19.5",
+      "uk": "17",
+      "eu": "52.5",
+      "cmLabel": "36",
+      "footCm": 33.8,
+      "footInches": "13 5/16"
+    },
+    {
+      "us": "18.5",
+      "pairedUs": "20",
+      "uk": "17.5",
+      "eu": "53",
+      "cmLabel": "36.5",
+      "footCm": 34.3,
+      "footInches": "13 1/2"
+    },
+    {
+      "us": "19",
+      "pairedUs": "20.5",
+      "uk": "18",
+      "eu": "53.5",
+      "cmLabel": "37",
+      "footCm": 34.8,
+      "footInches": "13 11/16"
+    },
+    {
+      "us": "19.5",
+      "pairedUs": "21",
+      "uk": "18.5",
+      "eu": "54",
+      "cmLabel": "37.5",
+      "footCm": 35.1,
+      "footInches": "13 13/16"
+    },
+    {
+      "us": "20",
+      "pairedUs": "21.5",
+      "uk": "19",
+      "eu": "54.5",
+      "cmLabel": "38",
+      "footCm": 35.6,
+      "footInches": "14"
+    },
+    {
+      "us": "20.5",
+      "pairedUs": "22",
+      "uk": "19.5",
+      "eu": "55",
+      "cmLabel": "38.5",
+      "footCm": 36.0,
+      "footInches": "14 3/16"
+    },
+    {
+      "us": "21",
+      "pairedUs": "22.5",
+      "uk": "20",
+      "eu": "55.5",
+      "cmLabel": "39",
+      "footCm": 36.4,
+      "footInches": "14 5/16"
+    },
+    {
+      "us": "21.5",
+      "pairedUs": "23",
+      "uk": "20.5",
+      "eu": "56",
+      "cmLabel": "39.5",
+      "footCm": 36.8,
+      "footInches": "14 1/2"
+    },
+    {
+      "us": "22",
+      "pairedUs": "23.5",
+      "uk": "21",
+      "eu": "56.5",
+      "cmLabel": "40",
+      "footCm": 37.3,
+      "footInches": "14 11/16"
+    }
+  ],
+  "Women": [
+    {
+      "us": "3.5",
+      "pairedUs": "2",
+      "uk": "1.5",
+      "eu": "33.5",
+      "cmLabel": "21",
+      "footCm": 20.8,
+      "footInches": "8 3/16"
+    },
+    {
+      "us": "4",
+      "pairedUs": "2.5",
+      "uk": "1.5",
+      "eu": "34.5",
+      "cmLabel": "21",
+      "footCm": 21.1,
+      "footInches": "8 5/16"
+    },
+    {
+      "us": "4.5",
+      "pairedUs": "3",
+      "uk": "2",
+      "eu": "35",
+      "cmLabel": "21.5",
+      "footCm": 21.6,
+      "footInches": "8 1/2"
+    },
+    {
+      "us": "5",
+      "pairedUs": "3.5",
+      "uk": "2.5",
+      "eu": "35.5",
+      "cmLabel": "22",
+      "footCm": 22.1,
+      "footInches": "8 11/16"
+    },
+    {
+      "us": "5.5",
+      "pairedUs": "4",
+      "uk": "3",
+      "eu": "36",
+      "cmLabel": "22.5",
+      "footCm": 22.4,
+      "footInches": "8 13/16"
+    },
+    {
+      "us": "6",
+      "pairedUs": "4.5",
+      "uk": "3.5",
+      "eu": "36.5",
+      "cmLabel": "23",
+      "footCm": 22.9,
+      "footInches": "9"
+    },
+    {
+      "us": "6.5",
+      "pairedUs": "5",
+      "uk": "4",
+      "eu": "37.5",
+      "cmLabel": "23.5",
+      "footCm": 23.3,
+      "footInches": "9 3/16"
+    },
+    {
+      "us": "7",
+      "pairedUs": "5.5",
+      "uk": "4.5",
+      "eu": "38",
+      "cmLabel": "24",
+      "footCm": 23.7,
+      "footInches": "9 5/16"
+    },
+    {
+      "us": "7.5",
+      "pairedUs": "6",
+      "uk": "5",
+      "eu": "38.5",
+      "cmLabel": "24.5",
+      "footCm": 24.1,
+      "footInches": "9 1/2"
+    },
+    {
+      "us": "8",
+      "pairedUs": "6.5",
+      "uk": "5.5",
+      "eu": "39",
+      "cmLabel": "25",
+      "footCm": 24.6,
+      "footInches": "9 11/16"
+    },
+    {
+      "us": "8.5",
+      "pairedUs": "7",
+      "uk": "6",
+      "eu": "40",
+      "cmLabel": "25.5",
+      "footCm": 24.9,
+      "footInches": "9 13/16"
+    },
+    {
+      "us": "9",
+      "pairedUs": "7.5",
+      "uk": "6.5",
+      "eu": "40.5",
+      "cmLabel": "26",
+      "footCm": 25.4,
+      "footInches": "10"
+    },
+    {
+      "us": "9.5",
+      "pairedUs": "8",
+      "uk": "7",
+      "eu": "41",
+      "cmLabel": "26.5",
+      "footCm": 25.9,
+      "footInches": "10 3/16"
+    },
+    {
+      "us": "10",
+      "pairedUs": "8.5",
+      "uk": "7.5",
+      "eu": "42",
+      "cmLabel": "27",
+      "footCm": 26.2,
+      "footInches": "10 5/16"
+    },
+    {
+      "us": "10.5",
+      "pairedUs": "9",
+      "uk": "8",
+      "eu": "42.5",
+      "cmLabel": "27.5",
+      "footCm": 26.7,
+      "footInches": "10 1/2"
+    },
+    {
+      "us": "11",
+      "pairedUs": "9.5",
+      "uk": "8.5",
+      "eu": "43",
+      "cmLabel": "28",
+      "footCm": 27.1,
+      "footInches": "10 11/16"
+    },
+    {
+      "us": "11.5",
+      "pairedUs": "10",
+      "uk": "9",
+      "eu": "44",
+      "cmLabel": "28.5",
+      "footCm": 27.5,
+      "footInches": "10 13/16"
+    },
+    {
+      "us": "12",
+      "pairedUs": "10.5",
+      "uk": "9.5",
+      "eu": "44.5",
+      "cmLabel": "29",
+      "footCm": 27.9,
+      "footInches": "11"
+    },
+    {
+      "us": "12.5",
+      "pairedUs": "11",
+      "uk": "10",
+      "eu": "45",
+      "cmLabel": "29.5",
+      "footCm": 28.4,
+      "footInches": "11 3/16"
+    },
+    {
+      "us": "13",
+      "pairedUs": "11.5",
+      "uk": "10.5",
+      "eu": "45.5",
+      "cmLabel": "30",
+      "footCm": 28.7,
+      "footInches": "11 5/16"
+    },
+    {
+      "us": "13.5",
+      "pairedUs": "12",
+      "uk": "11",
+      "eu": "46",
+      "cmLabel": "30.5",
+      "footCm": 29.2,
+      "footInches": "11 1/2"
+    },
+    {
+      "us": "14",
+      "pairedUs": "12.5",
+      "uk": "11.5",
+      "eu": "47",
+      "cmLabel": "31",
+      "footCm": 29.7,
+      "footInches": "11 11/16"
+    },
+    {
+      "us": "14.5",
+      "pairedUs": "13",
+      "uk": "12",
+      "eu": "47.5",
+      "cmLabel": "31.5",
+      "footCm": 30.0,
+      "footInches": "11 13/16"
+    },
+    {
+      "us": "15",
+      "pairedUs": "13.5",
+      "uk": "12.5",
+      "eu": "48",
+      "cmLabel": "32",
+      "footCm": 30.5,
+      "footInches": "12"
+    },
+    {
+      "us": "15.5",
+      "pairedUs": "14",
+      "uk": "13",
+      "eu": "48.5",
+      "cmLabel": "32.5",
+      "footCm": 31.0,
+      "footInches": "12 3/16"
+    },
+    {
+      "us": "16",
+      "pairedUs": "14.5",
+      "uk": "13.5",
+      "eu": "49",
+      "cmLabel": "33",
+      "footCm": 31.3,
+      "footInches": "12 5/16"
+    },
+    {
+      "us": "16.5",
+      "pairedUs": "15",
+      "uk": "14",
+      "eu": "50",
+      "cmLabel": "33.5",
+      "footCm": 31.8,
+      "footInches": "12 1/2"
+    },
+    {
+      "us": "17",
+      "pairedUs": "15.5",
+      "uk": "14.5",
+      "eu": "50.5",
+      "cmLabel": "34",
+      "footCm": 32.2,
+      "footInches": "12 11/16"
+    },
+    {
+      "us": "17.5",
+      "pairedUs": "16",
+      "uk": "15",
+      "eu": "51",
+      "cmLabel": "34.5",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "18",
+      "pairedUs": "16.5",
+      "uk": "15.5",
+      "eu": "51.5",
+      "cmLabel": "35",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "18.5",
+      "pairedUs": "17",
+      "uk": "16",
+      "eu": "52",
+      "cmLabel": "35.5",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "19",
+      "pairedUs": "17.5",
+      "uk": "16.5",
+      "eu": "52.5",
+      "cmLabel": "36",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "19.5",
+      "pairedUs": "18",
+      "uk": "17",
+      "eu": "53",
+      "cmLabel": "36.5",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "20",
+      "pairedUs": "18.5",
+      "uk": "17.5",
+      "eu": "53.5",
+      "cmLabel": "37",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "20.5",
+      "pairedUs": "19",
+      "uk": "18",
+      "eu": "54",
+      "cmLabel": "37.5",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "21",
+      "pairedUs": "19.5",
+      "uk": "18.5",
+      "eu": "54.5",
+      "cmLabel": "38",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "21.5",
+      "pairedUs": "20",
+      "uk": "19",
+      "eu": "55",
+      "cmLabel": "38.5",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "22",
+      "pairedUs": "20.5",
+      "uk": "19.5",
+      "eu": "55.5",
+      "cmLabel": "39",
+      "footCm": null,
+      "footInches": ""
+    },
+    {
+      "us": "22.5",
+      "pairedUs": "21",
+      "uk": "20",
+      "eu": "56",
+      "cmLabel": "39.5",
+      "footCm": null,
+      "footInches": ""
+    }
+  ],
+  "Kids": {
+    "Older Kids": [
+      {
+        "us": "1Y",
+        "pairedUs": null,
+        "uk": "13.5",
+        "eu": "32",
+        "cmLabel": "20",
+        "footCm": 20.2,
+        "footInches": "7 15/16"
+      },
+      {
+        "us": "1.5Y",
+        "pairedUs": null,
+        "uk": "1",
+        "eu": "33",
+        "cmLabel": "20.5",
+        "footCm": 20.5,
+        "footInches": "8 1/16"
+      },
+      {
+        "us": "2Y",
+        "pairedUs": null,
+        "uk": "1.5",
+        "eu": "33.5",
+        "cmLabel": "21",
+        "footCm": 21.0,
+        "footInches": "8 4/16"
+      },
+      {
+        "us": "2.5Y",
+        "pairedUs": null,
+        "uk": "2",
+        "eu": "34",
+        "cmLabel": "21.5",
+        "footCm": 21.4,
+        "footInches": "8 7/16"
+      },
+      {
+        "us": "3Y",
+        "pairedUs": null,
+        "uk": "2.5",
+        "eu": "35",
+        "cmLabel": "22",
+        "footCm": 21.7,
+        "footInches": "8 9/16"
+      },
+      {
+        "us": "3.5Y",
+        "pairedUs": null,
+        "uk": "3",
+        "eu": "35.5",
+        "cmLabel": "22.5",
+        "footCm": 22.2,
+        "footInches": "8 12/16"
+      },
+      {
+        "us": "4Y",
+        "pairedUs": null,
+        "uk": "3.5",
+        "eu": "36",
+        "cmLabel": "23",
+        "footCm": 22.4,
+        "footInches": "8 13/16"
+      },
+      {
+        "us": "4.5Y",
+        "pairedUs": null,
+        "uk": "4",
+        "eu": "36.5",
+        "cmLabel": "23.5",
+        "footCm": 22.7,
+        "footInches": "8 15/16"
+      },
+      {
+        "us": "5Y",
+        "pairedUs": null,
+        "uk": "4.5",
+        "eu": "37.5",
+        "cmLabel": "23.5",
+        "footCm": 23.2,
+        "footInches": "9 2/16"
+      },
+      {
+        "us": "5.5Y",
+        "pairedUs": null,
+        "uk": "5",
+        "eu": "38",
+        "cmLabel": "24",
+        "footCm": 23.5,
+        "footInches": "9 4/16"
+      },
+      {
+        "us": "6Y",
+        "pairedUs": null,
+        "uk": "5.5",
+        "eu": "38.5",
+        "cmLabel": "24",
+        "footCm": 23.8,
+        "footInches": "9 6/16"
+      },
+      {
+        "us": "6.5Y",
+        "pairedUs": null,
+        "uk": "6",
+        "eu": "39",
+        "cmLabel": "24.5",
+        "footCm": 24.3,
+        "footInches": "9 9/16"
+      },
+      {
+        "us": "7Y",
+        "pairedUs": null,
+        "uk": "6",
+        "eu": "40",
+        "cmLabel": "25",
+        "footCm": 24.6,
+        "footInches": "9 11/16"
+      }
+    ],
+    "Younger Kids": [
+      {
+        "us": "8C",
+        "pairedUs": null,
+        "uk": "7.5",
+        "eu": "25",
+        "cmLabel": "14",
+        "footCm": 15.1,
+        "footInches": "5 15/16"
+      },
+      {
+        "us": "9C",
+        "pairedUs": null,
+        "uk": "8.5",
+        "eu": "26",
+        "cmLabel": "15",
+        "footCm": 15.9,
+        "footInches": "6 4/16"
+      },
+      {
+        "us": "10C",
+        "pairedUs": null,
+        "uk": "9.5",
+        "eu": "27",
+        "cmLabel": "16",
+        "footCm": 16.7,
+        "footInches": "6 9/16"
+      },
+      {
+        "us": "10.5C",
+        "pairedUs": null,
+        "uk": "10",
+        "eu": "27.5",
+        "cmLabel": "16.5",
+        "footCm": 17.1,
+        "footInches": "6 12/16"
+      },
+      {
+        "us": "11C",
+        "pairedUs": null,
+        "uk": "10.5",
+        "eu": "28",
+        "cmLabel": "17",
+        "footCm": 17.6,
+        "footInches": "6 15/16"
+      },
+      {
+        "us": "11.5C",
+        "pairedUs": null,
+        "uk": "11",
+        "eu": "28.5",
+        "cmLabel": "17.5",
+        "footCm": 17.9,
+        "footInches": "7 1/16"
+      },
+      {
+        "us": "12C",
+        "pairedUs": null,
+        "uk": "11.5",
+        "eu": "29.5",
+        "cmLabel": "18",
+        "footCm": 18.4,
+        "footInches": "7 4/16"
+      },
+      {
+        "us": "12.5C",
+        "pairedUs": null,
+        "uk": "12",
+        "eu": "30",
+        "cmLabel": "18.5",
+        "footCm": 18.9,
+        "footInches": "7 7/16"
+      },
+      {
+        "us": "13C",
+        "pairedUs": null,
+        "uk": "12.5",
+        "eu": "31",
+        "cmLabel": "19",
+        "footCm": 19.2,
+        "footInches": "7 9/16"
+      },
+      {
+        "us": "13.5C",
+        "pairedUs": null,
+        "uk": "13",
+        "eu": "31.5",
+        "cmLabel": "19.5",
+        "footCm": 19.7,
+        "footInches": "7 12/16"
+      },
+      {
+        "us": "1Y",
+        "pairedUs": null,
+        "uk": "13.5",
+        "eu": "32",
+        "cmLabel": "20",
+        "footCm": 20.2,
+        "footInches": "7 15/16"
+      },
+      {
+        "us": "1.5Y",
+        "pairedUs": null,
+        "uk": "1",
+        "eu": "33",
+        "cmLabel": "20.5",
+        "footCm": 20.5,
+        "footInches": "8 1/16"
+      },
+      {
+        "us": "2Y",
+        "pairedUs": null,
+        "uk": "1.5",
+        "eu": "33.5",
+        "cmLabel": "21",
+        "footCm": 21.0,
+        "footInches": "8 4/16"
+      },
+      {
+        "us": "2.5Y",
+        "pairedUs": null,
+        "uk": "2",
+        "eu": "34",
+        "cmLabel": "21.5",
+        "footCm": 21.4,
+        "footInches": "8 7/16"
+      },
+      {
+        "us": "3Y",
+        "pairedUs": null,
+        "uk": "2.5",
+        "eu": "35",
+        "cmLabel": "22",
+        "footCm": 21.7,
+        "footInches": "8 9/16"
+      }
+    ]
+  }
+}

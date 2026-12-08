@@ -1,0 +1,337 @@
+.size-chart {
+  padding: 43px 36px 28px;
+}
+.size-chart-heading > .eyebrow {
+  font-size: 8px;
+  letter-spacing: 1.6px;
+}
+.size-chart-heading h2 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 450;
+  font-size: 34px;
+  line-height: 1.25;
+  letter-spacing: -1.1px;
+  margin: 11px 0;
+}
+.size-chart-heading > p {
+  font-size: 11px;
+  color: #858d77;
+  line-height: 1.8;
+  max-width: 680px;
+  padding-right: 15px;
+}
+.size-chart-audiences,
+.size-chart-kids-groups {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 23px;
+}
+.size-chart-audiences > button,
+.size-chart-kids-groups > button {
+  min-height: 34px;
+  padding: 0 15px;
+  border: 1px solid #dfe6d3;
+  font-size: 10px;
+}
+.size-chart-audiences > button.selected,
+.size-chart-kids-groups > button.selected {
+  background: #333d2b;
+  color: #fff;
+  border-color: #333d2b;
+}
+.size-chart-reference-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 22px 0 27px;
+  padding: 13px 15px;
+  background: #eff3e8;
+  border: 1px solid #e4eadb;
+  color: #7a8869;
+}
+.size-chart-reference-note > svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.size-chart-reference-note > p {
+  font-size: 9px;
+  line-height: 1.9;
+}
+.size-chart-layout {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 31px;
+}
+.size-chart-measure {
+  padding: 9px 23px 0 0;
+  border-right: 1px solid #e5e9dd;
+}
+.size-chart-measure > svg {
+  color: #7f8c6e;
+  margin-bottom: 17px;
+}
+.size-chart-measure h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 450;
+  line-height: 1.4;
+  letter-spacing: -0.5px;
+}
+.size-chart-measure ol {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+}
+.size-chart-measure li {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+.size-chart-measure li > span {
+  font-size: 8px;
+  color: #a4ad95;
+  letter-spacing: 0.5px;
+  line-height: 2.2;
+}
+.size-chart-measure li > p {
+  color: #858f76;
+  font-size: 10px;
+  line-height: 1.8;
+}
+.size-chart-kids-note {
+  color: #919c81;
+  font-size: 9px;
+  line-height: 2;
+  margin-top: 22px;
+}
+.size-chart-kids-note > strong {
+  color: #687855;
+  font-weight: 500;
+}
+.size-chart-table-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+.size-chart-table-toolbar > span {
+  font-size: 10px;
+  color: #677955;
+}
+.size-chart-table-toolbar > div {
+  display: flex;
+  border: 1px solid #dde5d1;
+}
+.size-chart-table-toolbar button {
+  min-width: 36px;
+  min-height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  color: #8b977a;
+}
+.size-chart-table-toolbar button.selected {
+  background: #ebf0e2;
+  color: #435534;
+}
+.size-chart-kids-groups {
+  margin: 0 0 14px;
+}
+.size-chart-kids-groups > button {
+  font-size: 9px;
+  min-height: 30px;
+  padding: 0 11px;
+}
+.size-chart-table-scroll {
+  max-height: 350px;
+  overflow: auto;
+  border: 1px solid #e0e6d7;
+  scrollbar-width: thin;
+  scrollbar-color: #c6d1b7 #f7f9f2;
+}
+.size-chart-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  min-width: 340px;
+  text-align: center;
+  font-size: 10px;
+}
+.size-chart-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f0f4e9;
+  color: #768767;
+  font-size: 9px;
+  line-height: 1.8;
+  font-weight: 500;
+  border-bottom: 1px solid #dce5d0;
+  padding: 12px 9px;
+  white-space: nowrap;
+}
+.size-chart-table thead small {
+  display: block;
+  font-size: 7px;
+  color: #9aa78b;
+  line-height: 1.7;
+}
+.size-chart-table tbody th,
+.size-chart-table td {
+  border-bottom: 1px solid #e9eee1;
+  padding: 12px 9px;
+  color: #8b967c;
+}
+.size-chart-table tbody th {
+  font-weight: 500;
+  color: #5c7049;
+}
+.size-chart-table tbody tr:nth-child(even) {
+  background: #fafbf7;
+}
+.size-chart-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.size-chart-table tbody th > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.size-chart-table tbody tr.size-chart-current > * {
+  background: #eaf1de;
+  color: #4b6636;
+}
+.size-chart-method {
+  font-size: 8px;
+  color: #98a38a;
+  line-height: 1.9;
+  margin-top: 12px;
+}
+.size-chart-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 9px;
+  color: #788a64;
+  border-bottom: 1px solid #bdcbb0;
+  padding-bottom: 5px;
+  margin-top: 16px;
+}
+.size-chart-empty {
+  padding: 25px 18px;
+  border: 1px solid #e1e8d7;
+  background: #f8faf4;
+  font-size: 11px;
+  color: #8c987c;
+  line-height: 1.9;
+}
+.size-chart-footer {
+  margin-top: 29px;
+  padding-top: 21px;
+  border-top: 1px solid #e5eadb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.size-chart-footer > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #a1ab93;
+  font-size: 8px;
+}
+.size-chart-footer .button {
+  font-size: 11px;
+  min-height: 42px;
+  padding: 0 18px;
+  gap: 23px;
+}
+@media (max-width: 760px) {
+  .size-chart {
+    padding: 43px 23px 23px;
+  }
+  .size-chart-heading h2 {
+    font-size: 29px;
+    letter-spacing: -0.8px;
+  }
+  .size-chart-heading > p {
+    font-size: 10px;
+    padding-right: 0;
+  }
+  .size-chart-audiences {
+    margin-top: 18px;
+  }
+  .size-chart-reference-note {
+    padding: 11px 12px;
+    margin: 19px 0 23px;
+  }
+  .size-chart-reference-note > p {
+    font-size: 8px;
+  }
+  .size-chart-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .size-chart-measure {
+    border-right: 0;
+    border-bottom: 1px solid #e4ead9;
+    padding: 0 0 21px;
+  }
+  .size-chart-measure > svg {
+    float: left;
+    width: 25px;
+    height: 25px;
+    margin: 0 11px 0 0;
+  }
+  .size-chart-measure h3 {
+    font-size: 18px;
+  }
+  .size-chart-measure ol {
+    gap: 9px;
+    margin-top: 15px;
+    clear: both;
+  }
+  .size-chart-measure li > p {
+    font-size: 9px;
+  }
+  .size-chart-kids-note {
+    margin-top: 15px;
+    font-size: 8px;
+  }
+  .size-chart-table-scroll {
+    max-height: 315px;
+  }
+  .size-chart-table {
+    min-width: 290px;
+    font-size: 10px;
+  }
+  .size-chart-table thead th {
+    padding: 11px 7px;
+    font-size: 8px;
+  }
+  .size-chart-table tbody th,
+  .size-chart-table td {
+    padding: 11px 7px;
+  }
+  .size-chart-footer {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 17px;
+    margin-top: 23px;
+  }
+  .size-chart-footer > span {
+    justify-content: center;
+    font-size: 7px;
+  }
+  .size-chart-footer .button {
+    width: 100%;
+    font-size: 10px;
+  }
+}

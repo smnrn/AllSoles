@@ -1,0 +1,645 @@
+.sneaker-wall {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 64px;
+  padding-top: 25px;
+  background: #f9f9f6;
+  border-top: 1px solid #e8e9e1;
+  border-bottom: 1px solid #e8e9e1;
+}
+.wall-masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+.wall-masthead > .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+.wall-masthead > .eyebrow > i {
+  width: 5px;
+  height: 5px;
+  background: #ed7739;
+  border-radius: 50%;
+}
+.wall-masthead > span:nth-child(2) {
+  color: #96998b;
+  font-size: 7px;
+  letter-spacing: 1.2px;
+}
+.wall-masthead .text-link {
+  font-size: 9px;
+  gap: 15px;
+  padding-bottom: 5px;
+  border-color: #bfc3b5;
+}
+.wall-product-heading {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 35px;
+  padding-top: 43px;
+  min-height: 144px;
+  z-index: 4;
+  pointer-events: none;
+}
+.wall-title {
+  animation: wall-title-in 0.4s ease;
+  max-width: 75%;
+}
+.wall-title > .eyebrow {
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+.wall-title > h2 {
+  font-family: 'Manrope', sans-serif;
+  text-transform: uppercase;
+  font-weight: 650;
+  font-size: clamp(27px, 3.3vw, 50px);
+  line-height: 1.1;
+  letter-spacing: -1.7px;
+  margin-top: 12px;
+}
+.wall-product-price {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-top: 10px;
+  flex-shrink: 0;
+}
+.wall-product-price > div {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  gap: 7px;
+}
+.wall-product-price strong {
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.3px;
+}
+.wall-product-price > div > span {
+  color: #909585;
+  font-size: 8px;
+}
+.wall-product-price .outline-icon {
+  pointer-events: auto;
+  width: 40px;
+  height: 40px;
+  border-color: #dfe2d7;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.2s;
+}
+.wall-product-price .outline-icon:hover {
+  background: #eef0e7;
+}
+.wall-stage {
+  position: relative;
+  height: clamp(320px, 29vw, 420px);
+  isolation: isolate;
+  touch-action: pan-y;
+  outline-offset: -8px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.wall-stage:focus-visible {
+  outline: 1px solid #929984;
+}
+.wall-floor {
+  position: absolute;
+  inset: 18% 0 0;
+  z-index: -1;
+  background: radial-gradient(ellipse at 50% 90%, #e9e9e347 0, #f9f9f600 65%);
+}
+.wall-pair {
+  position: absolute;
+  bottom: 18px;
+  width: min(47%, 650px);
+  height: 100%;
+  transform: translateX(-50%) scale(var(--wall-scale));
+  transform-origin: center bottom;
+  transition:
+    left 0.7s cubic-bezier(0.22, 0.68, 0.2, 1),
+    transform 0.7s cubic-bezier(0.22, 0.68, 0.2, 1),
+    opacity 0.5s;
+  cursor: pointer;
+  outline-offset: 2px;
+  -webkit-user-drag: none;
+}
+.wall-product-visual {
+  display: flex;
+  position: absolute;
+  width: 100%;
+  height: 79%;
+  left: 0;
+  bottom: 75px;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+}
+.wall-cutout {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: perspective(1000px) rotateZ(-7deg);
+  transform-origin: center 75%;
+  transition: transform 0.45s ease-out;
+  filter: drop-shadow(0 18px 10px #38322519);
+  -webkit-user-drag: none;
+  animation: wall-colorway-in 0.35s ease-out;
+}
+.wall-pair-active .wall-product-visual {
+  animation: wall-float 5s ease-in-out infinite;
+}
+.wall-pair-active .wall-cutout {
+  transform: perspective(1000px) rotateX(var(--wall-tilt-x, 0deg)) rotateY(var(--wall-tilt-y, 0deg))
+    rotateZ(-7deg);
+}
+.wall-plinth {
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: 38px;
+  height: 14px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #fff, #eeeee7 40%, #deded7);
+  box-shadow:
+    0 3px 5px #4b4a4213,
+    0 22px 14px -5px #403f3630;
+  transition:
+    background 0.5s,
+    box-shadow 0.5s;
+}
+.wall-plinth > i {
+  position: absolute;
+  top: 100%;
+  width: 10px;
+  height: 13px;
+  background: linear-gradient(90deg, #c9c9bd, #e7e7df);
+}
+.wall-plinth > i:first-child {
+  left: 10%;
+}
+.wall-plinth > i:last-child {
+  right: 10%;
+}
+.wall-pair-active .wall-plinth {
+  background: linear-gradient(180deg, #ffddbc, #ffa15b 24%, #fa782c 55%, #e26014);
+  box-shadow:
+    0 -1px 10px #ffba7b88,
+    0 3px 8px #fa8b4580,
+    0 14px 33px #f4975f50,
+    0 30px 17px -7px #50432c36;
+}
+.wall-pair-active .wall-plinth::after {
+  content: '';
+  position: absolute;
+  inset: -5px 5% -12px;
+  z-index: -1;
+  background: #ff9e63;
+  opacity: 0.2;
+  filter: blur(13px);
+}
+.wall-pair-label {
+  position: absolute;
+  top: 100%;
+  left: 8%;
+  right: 8%;
+  color: #999d8e;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 8px;
+  line-height: 1.5;
+  letter-spacing: 1px;
+  opacity: 1;
+  transition: opacity 0.3s;
+}
+.wall-pair-active .wall-pair-label {
+  opacity: 0;
+}
+.wall-stage-hint {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #a4a796;
+  font-size: 7px;
+  letter-spacing: 1.4px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.wall-stage-hint > svg {
+  width: 12px;
+}
+.wall-controls {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 20px;
+  padding-top: 37px;
+  padding-bottom: 30px;
+}
+.wall-color {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.wall-color > .colorway-picker {
+  width: 100%;
+}
+@keyframes wall-colorway-in {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.wall-color .eyebrow {
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+.wall-color > span:last-child {
+  font-size: 11px;
+}
+.wall-navigation {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+}
+.wall-arrow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 39px;
+  height: 39px;
+  border: 1px solid #dadfd0;
+  border-radius: 50%;
+  transition:
+    background 0.2s,
+    border-color 0.2s;
+}
+.wall-arrow:hover {
+  background: #efefe8;
+  border-color: #b6beaa;
+}
+.wall-arrow-previous > svg {
+  transform: rotate(180deg);
+}
+.wall-navigation > span {
+  font-size: 9px;
+  color: #a0a590;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+.wall-navigation strong {
+  color: #373d2d;
+  font-weight: 550;
+}
+.wall-shop-button {
+  justify-self: end;
+  background: #ed7d40;
+  color: #24261e;
+  font-size: 11px;
+  min-height: 45px;
+  gap: 25px;
+}
+.wall-shop-button:hover {
+  background: #e96c28;
+}
+.wall-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  border-top: 1px solid #e7e9df;
+  min-height: 63px;
+}
+.wall-selectors {
+  display: flex;
+  align-self: stretch;
+  gap: 28px;
+}
+.wall-selectors > button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 19px 0;
+  color: #8f9781;
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  transition: color 0.2s;
+}
+.wall-selectors > button > span:first-child {
+  color: #adb39f;
+  font-size: 7px;
+}
+.wall-selectors > button::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 100%;
+  top: -1px;
+  height: 2px;
+  background: #e67b42;
+  transition: right 0.35s;
+}
+.wall-selectors > button.selected {
+  color: #343b28;
+}
+.wall-selectors > button.selected::before {
+  right: 0;
+}
+.wall-selectors > button:hover {
+  color: #343b28;
+}
+.wall-bottom > small {
+  color: #9da58e;
+  font-size: 8px;
+  text-align: right;
+}
+@keyframes wall-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+@keyframes wall-title-in {
+  from {
+    opacity: 0.2;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1600px) {
+  .wall-pair {
+    width: min(43%, 740px);
+  }
+}
+@media (max-width: 1024px) {
+  .wall-masthead > span:nth-child(2) {
+    display: none;
+  }
+  .wall-title {
+    max-width: 67%;
+  }
+  .wall-title > h2 {
+    font-size: 32px;
+  }
+  .wall-product-heading {
+    min-height: 150px;
+  }
+  .wall-product-price {
+    gap: 13px;
+  }
+  .wall-product-price strong {
+    font-size: 15px;
+  }
+  .wall-selectors {
+    gap: 20px;
+  }
+  .wall-selectors > button {
+    gap: 6px;
+    font-size: 7px;
+  }
+  .wall-bottom > small {
+    max-width: 115px;
+    font-size: 7px;
+    line-height: 1.7;
+  }
+  .wall-shop-button {
+    gap: 15px;
+    padding-left: 17px;
+    padding-right: 17px;
+    font-size: 10px;
+  }
+  .wall-color > span:last-child {
+    font-size: 10px;
+  }
+  .wall-color .eyebrow {
+    font-size: 6px;
+  }
+  .wall-navigation {
+    gap: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .sneaker-wall {
+    margin-bottom: 38px;
+    padding-top: 20px;
+  }
+  .wall-masthead {
+    gap: 16px;
+  }
+  .wall-masthead > .eyebrow {
+    font-size: 8px;
+    gap: 7px;
+    letter-spacing: 1.2px;
+  }
+  .wall-masthead .text-link {
+    font-size: 8px;
+    gap: 9px;
+  }
+  .wall-masthead .text-link > svg {
+    width: 12px;
+  }
+  .wall-product-heading {
+    padding-top: 30px;
+    min-height: 160px;
+    gap: 18px;
+  }
+  .wall-title {
+    max-width: calc(100% - 110px);
+  }
+  .wall-title > .eyebrow {
+    font-size: 6px;
+    letter-spacing: 0.8px;
+    line-height: 1.8;
+    max-width: 220px;
+  }
+  .wall-title > h2 {
+    font-size: clamp(23px, 5.8vw, 35px);
+    letter-spacing: -0.8px;
+    margin-top: 11px;
+  }
+  .wall-product-price {
+    gap: 10px;
+    align-items: flex-end;
+    flex-direction: column;
+    padding-top: 3px;
+  }
+  .wall-product-price strong {
+    font-size: 13px;
+  }
+  .wall-product-price > div {
+    gap: 5px;
+  }
+  .wall-product-price > div > span {
+    font-size: 7px;
+  }
+  .wall-product-price .outline-icon {
+    width: 31px;
+    height: 31px;
+  }
+  .wall-product-price .outline-icon > svg {
+    width: 16px;
+  }
+  .wall-stage {
+    height: 270px;
+    margin-top: -3px;
+  }
+  .wall-pair {
+    width: 74%;
+    bottom: 18px;
+  }
+  .wall-product-visual {
+    height: 77%;
+    bottom: 73px;
+  }
+  .wall-plinth {
+    left: 0;
+    right: 0;
+    height: 12px;
+    bottom: 38px;
+  }
+  .wall-plinth > i {
+    height: 10px;
+    width: 7px;
+  }
+  .wall-cutout,
+  .wall-pair-active .wall-cutout {
+    transform: perspective(800px) rotateZ(-7deg);
+  }
+  .wall-pair-label {
+    font-size: 6px;
+    letter-spacing: 0.5px;
+    left: 0;
+    right: 0;
+  }
+  .wall-stage-hint {
+    font-size: 6px;
+    letter-spacing: 1.2px;
+  }
+  .wall-controls {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 23px 12px;
+    padding-top: 30px;
+    padding-bottom: 25px;
+  }
+  .wall-color {
+    gap: 7px;
+  }
+  .wall-color .eyebrow {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+  .wall-color > span:last-child {
+    font-size: 10px;
+  }
+  .wall-navigation {
+    gap: 11px;
+  }
+  .wall-navigation > span {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+  .wall-arrow {
+    width: 32px;
+    height: 32px;
+  }
+  .wall-arrow > svg {
+    width: 15px;
+  }
+  .wall-shop-button {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 45px;
+    font-size: 11px;
+    padding: 0 20px;
+  }
+  .wall-bottom {
+    flex-direction: column;
+    gap: 0;
+    align-items: stretch;
+    padding-bottom: 14px;
+  }
+  .wall-selectors {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 9px;
+    width: 100%;
+  }
+  .wall-selectors > button {
+    gap: 6px;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 6px;
+    letter-spacing: 0;
+    padding: 15px 0 11px;
+    line-height: 1.5;
+  }
+  .wall-selectors > button > span:first-child {
+    font-size: 7px;
+  }
+  .wall-bottom > small {
+    max-width: none;
+    font-size: 7px;
+    text-align: left;
+    margin-top: 3px;
+  }
+}
+@media (max-width: 370px) {
+  .wall-title > h2 {
+    font-size: 21px;
+  }
+  .wall-stage {
+    height: 245px;
+  }
+  .wall-product-heading {
+    min-height: 155px;
+  }
+  .wall-controls {
+    gap: 21px 8px;
+  }
+  .wall-color > span:last-child {
+    font-size: 9px;
+  }
+  .wall-color .eyebrow {
+    font-size: 5px;
+  }
+  .wall-navigation {
+    gap: 8px;
+  }
+  .wall-arrow {
+    width: 29px;
+    height: 29px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sneaker-wall *,
+  .sneaker-wall *::before,
+  .sneaker-wall *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
