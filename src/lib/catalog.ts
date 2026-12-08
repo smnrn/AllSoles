@@ -5,8 +5,11 @@ import type { Product } from '@/storefront/data'
 import { catalogTag } from './catalog-cache'
 import { getPayloadClient } from './payload'
 
-const photo = (media: string | number | Media | null | undefined) =>
-  media && typeof media === 'object' && media.url ? media.url : null
+const photo = (media: string | number | Media | null | undefined) => {
+  if (!media || typeof media !== 'object' || !media.url) return null
+  // Keep media URLs relative so images load cleanly on localhost, LAN IPs, and production hosts.
+  return media.url.replace(/^https?:\/\/[^/]+/i, '')
+}
 
 export function storefrontProduct(doc: ProductRecord): Product {
   const media = typeof doc.image === 'object' ? doc.image : null

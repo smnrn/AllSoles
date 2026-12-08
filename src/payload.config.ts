@@ -52,6 +52,9 @@ export default buildConfig({
     },
     components: {
       actions: ['/components/admin/AdminLogoutButton#AdminLogoutButton'],
+      logout: {
+        Button: '/components/admin/AdminLogoutButton#AdminLogoutButton',
+      },
       graphics: {
         Logo: '/components/admin/AdminBrand#AdminLogo',
         Icon: '/components/admin/AdminBrand#AdminIcon',

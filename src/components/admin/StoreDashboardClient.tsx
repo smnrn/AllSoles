@@ -82,6 +82,17 @@ export function StoreDashboardClient({
 
   const [notice, setNotice] = useState<{ kind: 'success' | 'error'; text: string } | null>(null)
   const [busyId, setBusyId] = useState<string | null>(null)
+  const [showGuide, setShowGuide] = useState(true)
+  const [loggingOut, setLoggingOut] = useState(false)
+
+  async function handleLogout() {
+    setLoggingOut(true)
+    try {
+      await fetch('/api/admins/logout', { method: 'POST', credentials: 'include' })
+    } finally {
+      window.location.assign('/')
+    }
+  }
 
   // Inventory filters & inline edits
   const [search, setSearch] = useState('')
@@ -615,6 +626,13 @@ export function StoreDashboardClient({
           </p>
         </div>
         <div className={styles.headerActions}>
+          <button
+            type="button"
+            className={styles.btnSmall}
+            onClick={() => setShowGuide((v) => !v)}
+          >
+            {showGuide ? 'Hide quick guide' : 'Show quick guide'}
+          </button>
           <a className={styles.btnSecondary} href="/" target="_blank" rel="noreferrer">
             View storefront ↗
           </a>
@@ -624,8 +642,50 @@ export function StoreDashboardClient({
           <button type="button" className={styles.btnPrimary} onClick={() => setTab('post-item')}>
             + Post new item
           </button>
+          <button
+            type="button"
+            className={styles.btnDanger}
+            style={{ padding: '9px 14px', fontSize: 12 }}
+            disabled={loggingOut}
+            onClick={() => void handleLogout()}
+          >
+            {loggingOut ? 'Logging out…' : 'Log out'}
+          </button>
         </div>
       </div>
+
+      {showGuide && (
+        <div className={styles.guideBox} aria-label="Quick start guide">
+          <div className={styles.guideHeader}>
+            <strong>New to ALLSOLES Admin? Click any step below to get started:</strong>
+            <button type="button" className={styles.btnSmall} onClick={() => setShowGuide(false)}>
+              Got it
+            </button>
+          </div>
+          <div className={styles.guideGrid}>
+            <button type="button" className={styles.guideCard} onClick={() => setTab('post-item')}>
+              <span className={styles.guideStep}>Step 1 · Catalog</span>
+              <strong>Post a new shoe</strong>
+              <span>Upload a photo, set the peso price, and initialize stock per US size.</span>
+            </button>
+            <button type="button" className={styles.guideCard} onClick={() => setTab('inventory')}>
+              <span className={styles.guideStep}>Step 2 · Inventory</span>
+              <strong>Adjust prices &amp; sizes</strong>
+              <span>Edit prices inline, click Sizes to edit stock per size, or use + Receive.</span>
+            </button>
+            <button type="button" className={styles.guideCard} onClick={() => setTab('vouchers')}>
+              <span className={styles.guideStep}>Step 3 · Promotions</span>
+              <strong>Post a voucher</strong>
+              <span>Create a % or ₱ discount code and cap how many customers can use it.</span>
+            </button>
+            <button type="button" className={styles.guideCard} onClick={() => setTab('orders')}>
+              <span className={styles.guideStep}>Step 4 · Fulfillment</span>
+              <strong>Confirm or decline orders</strong>
+              <span>Review customer requests. Declining automatically restores size stock.</span>
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* KPI Cards */}
       <div className={styles.kpiGrid}>

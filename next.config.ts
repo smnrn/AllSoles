@@ -20,13 +20,9 @@ const nextConfig: NextConfig = {
     root: path.resolve(dirname),
   },
   output: 'standalone',
-  // Payload serves uploads from /api/media/file/... URLs.
+  // Serve local static assets and Payload /api/media/file/... images directly without host blocks.
   images: {
-    localPatterns: [{ pathname: '/api/media/file/**' }, { pathname: '/**' }],
-    remotePatterns: [
-      { protocol: 'http', hostname: 'localhost', pathname: '/api/media/file/**' },
-      { protocol: 'http', hostname: '127.0.0.1', pathname: '/api/media/file/**' },
-    ],
+    unoptimized: true,
   },
   env: {
     NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
